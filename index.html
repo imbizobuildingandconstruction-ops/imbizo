@@ -7,69 +7,102 @@
 <style>
 *{box-sizing:border-box} html{scroll-behavior:smooth}
 body{font-family:Arial,sans-serif;margin:0;background:#fff;color:#111}
-header{background:#000;color:#fff;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
-header b{color:#ffcc00;font-size:18px}
-header a{color:#fff;text-decoration:none;font-size:13px}
-.btn-gold{background:#ffcc00;color:#000!important;padding:11px 18px;border-radius:20px;text-decoration:none;font-weight:bold;display:inline-block}
-.btn-white{background:#fff;color:#000;padding:11px 18px;border-radius:20px;text-decoration:none;font-weight:bold;display:inline-block}
-.hero{background:#000;color:#fff;padding:30px 16px}
-.hero h1{font-size:42px;line-height:1.05;margin:10px 0}
-.hero h1 span{color:#ffcc00}
-.hero img{width:100%;border-radius:14px;margin-top:16px}
-section{padding:26px 16px;max-width:900px;margin:0 auto}
-section h2{font-size:28px;text-align:center}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
-.card{background:#fff;border:1px solid #eee;border-radius:14px;padding:16px;text-align:center}
-.card a{color:#000;font-weight:bold}
-.contact{background:#000;color:#fff;border-radius:14px;padding:22px}
-.contact a{color:#ffcc00}
-footer{background:#000;color:#aaa;text-align:center;padding:18px;font-size:12px}
-@media(min-width:700px){.hero h1{font-size:64px}.grid{grid-template-columns:repeat(4,1fr)}}
+.gold{color:#C9A227}
+header{background:#000;color:#fff;padding:10px 14px;display:flex;justify-content:space-between;align-items:flex-start;position:sticky;top:0;z-index:20}
+header img{height:62px;background:#fff;border-radius:10px;padding:4px}
+header .right{flex:1;text-align:right}
+header .right a{color:#fff;text-decoration:none;font-size:13px}
+.btn-gold{background:#C9A227;color:#000!important;padding:12px 20px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block}
+.btn-white{background:#fff;color:#000;padding:12px 20px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block}
+.hero{background:#000;color:#fff;padding:26px 16px 0}
+.hero h1{font-size:48px;line-height:1;margin:8px 0}
+.hero h1 span{color:#C9A227}
+.hero img{width:100%;display:block;border-radius:0 0 28px 28px;margin-top:14px}
+section{padding:26px 16px;max-width:920px;margin:0 auto}
+section h2{font-size:30px;text-align:center;margin:6px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+.card{background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,.06);position:relative;padding-bottom:14px}
+.card img{width:100%;height:115px;object-fit:cover;display:block}
+.card .icon{width:56px;height:56px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;margin:-28px auto 6px;position:relative;box-shadow:0 2px 8px rgba(0,0,0,.15);border:2px solid #C9A227}
+.card a{color:#C9A227;font-weight:bold;text-decoration:none;font-size:13px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.gallery img{width:100%;height:150px;object-fit:cover;border-radius:14px;border:1px solid #eee}
+.contact{background:#000;color:#fff;border-radius:0;padding:26px 16px}
+.contact a{color:#fff;text-decoration:none}
+.contact .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+.contact .item{display:flex;gap:10px;align-items:flex-start}
+.contact .ic{width:38px;height:38px;border:1.5px solid #C9A227;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+footer{background:#000;color:#aaa;text-align:center;padding:18px 14px;font-size:12px;border-top:1px solid #C9A227}
+@media(min-width:700px){.hero h1{font-size:64px}.grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<header><b>IMBIZO</b><span><a href="#services">Services</a> &nbsp; <a href="#contact">Contact</a></span><a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote">Get a Quote</a></header>
+
+<header>
+<img src="logo.jpg" alt="IMBIZO">
+<div class="right">
+<a href="#services">Services</a> &nbsp; <a href="#gallery">Our Work</a> &nbsp; <a href="#contact">Contact</a><br><br>
+<a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote">Get a Quote &nbsp; →</a>
+</div>
+<div style="font-size:22px;margin-left:10px">☰</div>
+</header>
 
 <div class="hero">
-<p style="color:#ffcc00">📍 SOWETO • GAUTENG</p>
-<h1>We Build<br><span>Soweto</span><br>Strong</h1>
-<p><b>Your Trusted Construction Team</b><br>serving Soweto & Gauteng.</p>
-<a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote">Get a Quote →</a>
-<a class="btn-white" href="#services" style="margin-left:8px">Our Services →</a>
+<p style="color:#C9A227;margin:0;letter-spacing:2px">— SOWETO GAUTENG</p>
+<h1>We Build<br><span>Soweto Strong</span></h1>
+<p style="font-size:17px">Your Trusted Construction Team</p>
+<a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote">Get a Quote &nbsp; →</a>
+<a class="btn-white" href="#services" style="margin-left:8px">Our Services &nbsp; →</a>
 <br><br>
-<a href="tel:+27718443004" style="color:#fff">📞 Call 071 844 3004</a>
-<img src="imbizo%20final.jpeg" alt="Imbizo Van">
-<p>✅ Quality Workmanship &nbsp; 👷 Experienced Team &nbsp; 🏠 Residential & Commercial</p>
+<a href="tel:+27718443004" style="color:#fff;text-decoration:none;font-size:18px">📞 Call <b>071 844 3004</b></a>
+<img src="van.jpg" alt="Imbizo Van">
 </div>
 
-<section id="services">
-<p style="text-align:center;color:#c90">— WHAT WE DO —</p>
+<section id="services" style="background:#f4f4f4">
+<p style="text-align:center;margin:0">🛠️</p>
 <h2>Our Services</h2>
-<p style="text-align:center;color:#555">Tap any service to get a quote for it on WhatsApp:</p>
+<p style="text-align:center;color:#777;font-size:14px">Quality building and construction services<br>for homes and businesses in Soweto.</p>
 <div class="grid">
-<div class="card"><b>🏠 House Building</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20House%20Building">Get Quote →</a></div>
-<div class="card"><b>🔨 Renovations</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Renovations">Get Quote →</a></div>
-<div class="card"><b>🧱 Plastering</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Plastering">Get Quote →</a></div>
-<div class="card"><b>🪨 Floor Tiling</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Floor%20Tiling">Get Quote →</a></div>
-<div class="card"><b>✨ Advanced Plastering</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Advanced%20Plastering">Get Quote →</a></div>
-<div class="card"><b>🧱 Wall Tiling</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Wall%20Tiling">Get Quote →</a></div>
-<div class="card"><b>🏠 Roofing</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Roofing">Get Quote →</a></div>
-<div class="card"><b>🛣️ Paving</b><br><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Paving">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=600"><div class="icon">🏠</div><b>House Building</b><p style="color:#777;font-size:13px">Complete new homes built to strong,<br>lasting standards.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20House%20Building">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?w=600"><div class="icon">🛠️</div><b>Renovations</b><p style="color:#777;font-size:13px">Transform and upgrade your home<br>with expert renovations.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Renovations">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=600"><div class="icon">🧱</div><b>Plastering</b><p style="color:#777;font-size:13px">Smooth, durable plastering for walls<br>inside and out.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Plastering">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600"><div class="icon">🔷</div><b>Floor Tiling</b><p style="color:#777;font-size:13px">Neat and professional floor tiling<br>for any space.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Floor%20Tiling">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600"><div class="icon">✨</div><b>Advanced Plastering</b><p style="color:#777;font-size:13px">High-quality finishes and skilled<br>advanced plastering.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Advanced%20Plastering">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600"><div class="icon">🪟</div><b>Wall Tiling</b><p style="color:#777;font-size:13px">Elegant wall tiling for bathrooms,<br>kitchens & more.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Wall%20Tiling">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1632759145351-1d592919f522?w=600"><div class="icon">🏠</div><b>Roofing</b><p style="color:#777;font-size:13px">Reliable roofing installation, repairs<br>& replacements.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Roofing">Get Quote →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600"><div class="icon">🧱</div><b>Paving</b><p style="color:#777;font-size:13px">Strong, attractive paving for driveways<br>& outdoor areas.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Paving">Get Quote →</a></div>
 </div>
 </section>
 
-<section id="contact">
-<div class="contact">
-<h2 style="text-align:left">Let's Build Your Home</h2>
-<p>📞 <a href="tel:+27718443004">Call: +27 71 844 3004</a></p>
-<p>💬 <a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote">Chat on WhatsApp</a></p>
-<p>✉️ <a href="mailto:imbizobuildingandconstruction@gmail.com">Email Company</a> — imbizobuildingandconstruction@gmail.com</p>
-<p>✉️ <a href="mailto:xoliswamaseko948@gmail.com">Email CEO</a> — xoliswamaseko948@gmail.com</p>
-<p>📸 <a href="https://instagram.com/xoliswa2048">Instagram @xoliswa2048</a></p>
-<p>📍 Soweto, Gauteng</p>
-<a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote">💬 Chat on WhatsApp Now</a>
-</div>
+<section id="gallery">
+<p style="text-align:center;margin:0">🏗️</p>
+<h2>Our Work</h2>
+<p style="text-align:center;color:#777;font-size:14px">Proudly building in Soweto with the IMBIZO team on site every day.</p>
+<div class="gallery"><img src="logo.jpg" alt="Imbizo Logo"><img src="van.jpg" alt="Imbizo Van"></div>
+<div style="display:flex;justify-content:space-around;text-align:center;margin-top:12px;font-size:12px;font-weight:bold"><span>✅<br>Trusted Team</span><span>🏗️<br>Quality Work</span><span>🏠<br>Soweto Based</span></div>
 </section>
-<footer>IMBIZO BUILDING AND CONSTRUCTION (PTY) LTD | Soweto, Gauteng | All rights reserved</footer>
+
+<section id="contact" class="contact">
+<p style="text-align:center;margin:0">🏗️</p>
+<h2 style="margin:6px 0">Lets Build <span class="gold">Your Home</span></h2>
+<p style="text-align:center;color:#ccc;font-size:14px">Get in touch today for a free quote and reliable construction advice.</p>
+<div class="cgrid">
+<div class="item"><div class="ic">📞</div><div><small style="color:#aaa">Call Us</small><br><a href="tel:+27718443004"><b>071 844 3004</b></a></div></div>
+<div class="item"><div class="ic">💬</div><div><small style="color:#aaa">WhatsApp</small><br><a href="https://wa.me/27718443004"><b>071 844 3004</b></a></div></div>
+<div class="item"><div class="ic">✉️</div><div><small style="color:#aaa">Email Company</small><br><a href="mailto:info@imbizobuilding.co.za"><b>info@imbizobuilding.co.za</b></a></div></div>
+<div class="item"><div class="ic">👤</div><div><small style="color:#aaa">Email CEO</small><br><a href="mailto:ceo@imbizobuilding.co.za"><b>ceo@imbizobuilding.co.za</b></a></div></div>
+<div class="item"><div class="ic">📸</div><div><small style="color:#aaa">Instagram</small><br><a href="https://instagram.com/xoliswa2048"><b>@xoliswa2048</b></a></div></div>
+<div class="item"><div class="ic">📍</div><div><small style="color:#aaa">Location</small><br><b>Soweto, Gauteng</b></div></div>
+</div>
+<a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote" style="width:100%;text-align:center">💬 Chat on WhatsApp Now &nbsp; →</a>
+</section>
+
+<footer>
+<img src="logo.jpg" alt="IMBIZO" style="height:55px;background:#fff;border-radius:10px;padding:4px"><br>
+<b style="color:#C9A227;letter-spacing:2px">IMBIZO</b><br>
+BUILDING AND CONSTRUCTION PTY LTD<br>
+SOWETO • GAUTENG<br><br>
+© 2025 IMBIZO Building and Construction (Pty) Ltd. All Rights Reserved.
+</footer>
 </body>
 </html>
