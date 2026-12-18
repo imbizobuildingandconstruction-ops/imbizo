@@ -29,8 +29,9 @@ section h2{font-size:30px;text-align:center;margin:6px 0}
 .gallery img{width:100%;height:150px;object-fit:cover;border-radius:14px;border:1px solid #eee}
 .contact{background:#000;color:#fff;border-radius:0;padding:26px 16px}
 .contact a{color:#fff;text-decoration:none}
-.contact .cgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
-.contact .item{display:flex;gap:10px;align-items:flex-start}
+.contact .cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:18px 0}
+.contact .item{min-width:0}
+.contact .item b{font-size:13px;word-break:break-all}
 .contact .ic{width:38px;height:38px;border:1.5px solid #C9A227;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0}
 footer{background:#000;color:#aaa;text-align:center;padding:18px 14px;font-size:12px;border-top:1px solid #C9A227}
 @media(min-width:700px){.hero h1{font-size:64px}.grid{grid-template-columns:repeat(2,1fr)}}
@@ -105,4 +106,5 @@ SOWETO • GAUTENG<br><br>
 © 2025 IMBIZO Building and Construction (Pty) Ltd. All Rights Reserved.
 </footer>
 </body>
-</html>
+                                                                          </html>
+                                                
