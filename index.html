@@ -14,12 +14,13 @@ header .right{flex:1;text-align:right}
 header .right a{color:#fff;text-decoration:none;font-size:12px}
 .btn-gold{background:linear-gradient(180deg,#E6C84A,#C9A227);color:#000!important;padding:11px 18px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block;font-size:13px;box-shadow:0 4px 14px rgba(201,162,39,.35)}
 .btn-dark{background:#000;color:#fff;padding:11px 18px;border-radius:25px;text-decoration:none;font-weight:bold;display:inline-block;font-size:13px;border:1px solid #444}
-.hero{background:#000;color:#fff;padding:22px 16px 0;position:relative;overflow:hidden}
+.hero{background:#000;color:#fff;padding:22px 0 0;position:relative;overflow:hidden}
+.hero .inner{padding:0 16px}
 .hero .top{color:#C9A227;letter-spacing:2px;font-size:11px}
 .hero h1{font-size:46px;line-height:1.02;margin:10px 0}
 .hero h1 span{color:#C9A227}
 .hero p{font-size:14px;color:#ddd;line-height:1.5}
-.hero img{width:100%;display:block;border-radius:22px 22px 0 0;margin-top:16px}
+.hero img{width:100%;height:260px;object-fit:cover;display:block;border-radius:0;margin-top:16px}
 .hero .pill{display:inline-flex;gap:8px;align-items:center;background:#111;border:1px solid #333;border-radius:20px;padding:7px 12px;font-size:11px;margin-top:12px}
 section{padding:26px 16px;max-width:920px;margin:0 auto}
 section h2{font-size:30px;text-align:center;margin:6px 0}
@@ -27,14 +28,14 @@ section h2{font-size:30px;text-align:center;margin:6px 0}
 .sub{text-align:center;color:#666;font-size:13px;line-height:1.5}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:18px}
 .card{background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.08);padding-bottom:12px}
-.card img{width:100%;height:115px;object-fit:cover;display:block}
+.card img{width:100%;height:125px;object-fit:cover;display:block}
 .card .body{padding:10px 12px 2px;position:relative}
 .card .icon{width:44px;height:44px;background:#C9A227;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;margin:-28px 0 8px;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
 .card b{font-size:14px}
 .card p{color:#666;font-size:12px;line-height:1.45;margin:6px 0 8px}
 .card a{color:#C9A227;font-weight:bold;text-decoration:none;font-size:12px}
 .work{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.08);margin-top:14px}
-.work img{width:100%;height:180px;object-fit:cover;display:block}
+.work img{width:100%;height:230px;object-fit:cover;display:block}
 .cta{text-align:center;padding:22px 10px 6px}
 .cta img{height:62px;background:#fff;border-radius:12px;padding:4px}
 .cta .row{display:flex;justify-content:space-around;text-align:center;margin-top:16px;font-size:11px;font-weight:bold;color:#333}
@@ -49,7 +50,7 @@ section h2{font-size:30px;text-align:center;margin:6px 0}
 .contact .item b{font-size:12px;word-break:break-all}
 footer{background:#000;color:#aaa;text-align:center;padding:18px 14px;font-size:12px;border-top:1px solid #C9A227}
 footer img{height:52px;background:#fff;border-radius:10px;padding:4px}
-@media(min-width:700px){.hero h1{font-size:62px}}
+@media(min-width:700px){.hero h1{font-size:62px}.hero img{height:320px}}
 </style>
 </head>
 <body>
@@ -63,6 +64,7 @@ footer img{height:52px;background:#fff;border-radius:10px;padding:4px}
 </header>
 
 <div class="hero">
+<div class="inner">
 <p class="top">— SOWETO GAUTENG</p>
 <h1>We Build<br><span>Soweto Strong</span></h1>
 <p><b style="color:#fff">Your Trusted Construction Team</b><br>Quality building, renovations and finishing for homes and businesses across Soweto — built to last, built with pride.</p>
@@ -72,7 +74,8 @@ footer img{height:52px;background:#fff;border-radius:10px;padding:4px}
 <a href="tel:+27718443004" style="color:#fff;text-decoration:none;font-size:15px">📞 Call Us Anytime<br><b>071 844 3004</b></a>
 <div style="font-size:12px;color:#C9A227;margin-top:8px">★★★★★ &nbsp;•&nbsp; Trusted &nbsp;•&nbsp; Reliable &nbsp;•&nbsp; Quality Work</div>
 <div class="pill">🏠 &nbsp; Residential &nbsp; • &nbsp; Commercial &nbsp; • &nbsp; Renovations</div>
-<img src="van.jpg" alt="Imbizo Van">
+</div>
+<img src="van.jpg" alt="Imbizo Bakkie in Soweto">
 </div>
 
 <section id="services">
@@ -80,7 +83,7 @@ footer img{height:52px;background:#fff;border-radius:10px;padding:4px}
 <h2>Our Services</h2>
 <p class="sub">From foundations to finishes, we deliver quality workmanship<br>on every project.</p>
 <div class="grid">
-<div class="card"><img src="house-building.jpg"><div class="body"><div class="icon">🏠</div><b>House Building</b><p>We build strong new homes from foundation to roof — brickwork, walls and structure.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20House%20Building">Get Quote →</a></div></div>
+<div class="card"><img src="house-building.jpg"><div class="body"><div class="icon">🏠</div><b>House Building</b><p>We plaster walls in new houses from foundation to roof — brickwork, walls and structure.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20House%20Building">Get Quote →</a></div></div>
 <div class="card"><img src="renovations.jpg"><div class="body"><div class="icon">🏠</div><b>Renovations</b><p>We renovate and upgrade homes — new rooms, extensions, modern kitchens and bathrooms.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Renovations">Get Quote →</a></div></div>
 <div class="card"><img src="plastering.jpg"><div class="body"><div class="icon">🧱</div><b>Plastering</b><p>We plaster walls inside and outside — smooth, strong and ready for painting.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Plastering">Get Quote →</a></div></div>
 <div class="card"><img src="floor-tiling.jpg"><div class="body"><div class="icon">🔷</div><b>Floor Tiling</b><p>We lay floor tiles neatly — ceramic, porcelain and vinyl.</p><a href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20quote%20for%20Floor%20Tiling">Get Quote →</a></div></div>
@@ -113,7 +116,7 @@ footer img{height:52px;background:#fff;border-radius:10px;padding:4px}
 <div class="item"><div class="ic">💬</div><div><small style="color:#aaa">WhatsApp</small><br><a href="https://wa.me/27718443004"><b>071 844 3004</b></a></div></div>
 <div class="item"><div class="ic">✉️</div><div><small style="color:#aaa">Email Company</small><br><a href="mailto:info@imbizobuilding.co.za"><b>info@imbizobuilding.co.za</b></a></div></div>
 <div class="item"><div class="ic">👤</div><div><small style="color:#aaa">Email CEO</small><br><a href="mailto:ceo@imbizobuilding.co.za"><b>ceo@imbizobuilding.co.za</b></a></div></div>
-<div class="item"><div class="ic">📸</div><div><small style="color:#aaa">Instagram</small><br><a href="https://instagram.com/xoliswa2048"><b>@xoliswa2048</b></a></div></div>
+<div class="item"><div class="ic">📸</div><div><small style="color:#aaa">Instagram</small><br><a href="https://instagram.com/imbizo.building.construction"><b>@imbizo.building.construction</b></a></div></div>
 <div class="item"><div class="ic">📍</div><div><small style="color:#aaa">Location</small><br><b>Soweto, Gauteng, South Africa</b></div></div>
 </div>
 <a class="btn-gold" href="https://wa.me/27718443004?text=Hi%20Imbizo%2C%20I%20need%20a%20free%20quote" style="width:100%;text-align:center">💬 Chat on WhatsApp Now →</a>
